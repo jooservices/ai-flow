@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 # Dependencies are for aiflow.v4 only; the current flow keeps running on the standard library.
 dependencies = [
     "fastapi>=0.162.0",
-    "uvicorn>=0.32",
+    "uvicorn>=0.55.0",
     "pydantic>=2.14.2",
     "psycopg[binary,pool]>=3.3.6",
     "httpx>=0.27",

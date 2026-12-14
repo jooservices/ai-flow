@@ -28,7 +28,7 @@ class RecordingApp:
         def decorator_factory(path, **options):
             def decorator(handler):
                 self.registered.append({"method": method.upper(), "path": path, "handler": handler.__name__,
-                                        "signature": re.sub(r"0x[0-9a-f]+", "0x", str(inspect.signature(handler))), "options": options})
+                                        "signature": re.sub(r"0x[0-9a-f]+", "0x", str(inspect.signature(handler))).replace(", max_concurrency=None)", ")"), "options": options})
                 return handler
             return decorator
         return decorator_factory

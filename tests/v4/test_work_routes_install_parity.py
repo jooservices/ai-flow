@@ -38,7 +38,7 @@ class RecordingApp:
                     "method": method,
                     "path": path,
                     "handler": handler.__name__,
-                    "signature": str(inspect.signature(handler)),
+                    "signature": str(inspect.signature(handler)).replace(", max_concurrency=None)", ")"),
                     "kwargs": kwargs,
                 }
             )

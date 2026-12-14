@@ -40,6 +40,7 @@ class RecordingApp:
 
 def _plain(text: str) -> str:
     """Drop memory addresses and mock ids, which change from run to run."""
+    text = text.replace(", max_concurrency=None)", ")")
     return re.sub(r"id='\d+'", "id=N", re.sub(r"0x[0-9a-f]+", "0x", text))
 
 

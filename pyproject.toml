@@ -5,7 +5,7 @@ description = "Jira-driven multi-AI delivery flow. aiflow/ is the current flow (
 requires-python = ">=3.12"
 # Dependencies are for aiflow.v4 only; the current flow keeps running on the standard library.
 dependencies = [
-    "fastapi>=0.165.2",
+    "fastapi>=0.168.0",
     "uvicorn>=0.56.0",
     "pydantic>=2.14.4",
     "psycopg[binary,pool]>=3.3.9",
